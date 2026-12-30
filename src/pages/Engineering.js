@@ -20,7 +20,7 @@ const Engineering = () => {
 		<PageIntro
 			label="Engineering"
 			title="Built, shipped, measured"
-			lede={`${totalProjects} systems, six years of production work, and the stack that carried them. The three at the top are where optimisation and physics do real work.`}
+			lede={`${totalProjects} systems, six years of production work, and the stack that carried them. Newest work sits at the top; filter by discipline to narrow the sheet.`}
 			facts={[
 				{ value: String(totalProjects), label: "systems on file" },
 				{ value: "6 yr", label: "in production" },

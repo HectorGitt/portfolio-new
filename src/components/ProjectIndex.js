@@ -5,6 +5,7 @@ import { selected, archive, disciplines } from "../content/projects";
 import { useScroll } from "./useScroll";
 import SheetHead from "./SheetHead";
 import Lightbox from "./Lightbox";
+import VideoPlate from "./VideoPlate";
 import { Page, Sheet, Eyebrow, TagRow, Tag, Callout, revealUp, revealStagger } from "./ui";
 import { color, font, bp } from "../theme";
 
@@ -60,7 +61,12 @@ const ProjectIndex = () => {
 
 							<EntryBody>
 								<PlotCell>
-									{p.image ? (
+									{p.video ? (
+										<VideoPlate
+											youtubeId={p.video.youtubeId}
+											title={p.video.title || `${p.name} demo`}
+										/>
+									) : p.image ? (
 										<ZoomButton
 											type="button"
 											onClick={() =>

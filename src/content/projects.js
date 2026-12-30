@@ -47,6 +47,10 @@ export const selected = [
 		discipline: "or",
 		year: "2026",
 		image: solidify,
+		video: {
+			youtubeId: "guURp0dNtBA",
+			title: "Solidify: engineering machines in 3D and VR demo",
+		},
 		summary:
 			"An engineering platform where machines run on their own physics. 95 hand-built rigs across 16 systems, from a four-stroke diesel and a synchromesh gearbox to a whole tractor at work, can be cut open at any angle, taken apart and run, with every reading computed by the rig itself. Create in 3D turns a description or a photo into a working model: Gemini plans the parts and how each is held, the app assembles them by relation rather than by coordinates, and checks the result before anyone sees it, turning the mechanism through a cycle to catch parts that collide or come loose. Any lab or model opens in a Quest headset through WebXR, on the table at hand size or beside you at real size. Models save to .slfy, an open format with a public specification and schema.",
 		method: [
@@ -76,8 +80,110 @@ export const selected = [
 		// The app's repository is not public; the product, the demo and the open format are.
 		links: [
 			{ label: "Live", href: "https://solidify.studio/?utm_source=deniyi.link&utm_medium=referral&utm_campaign=portfolio" },
+			{ label: "Demo video", href: "https://youtu.be/guURp0dNtBA" },
 			{ label: "Format", href: "https://slfy.solidify.studio" },
 			{ label: "Format code", href: "https://github.com/HectorGitt/slfy" },
+		],
+	},
+	{
+		id: "haven",
+		name: "Haven",
+		kind: "Offline spray diary & safe-harvest calculator",
+		discipline: "ai",
+		year: "2026",
+		image: null,
+		video: {
+			youtubeId: "H6RgN9teuVY",
+			title: "Haven: offline spray diary and safe-harvest dates demo",
+		},
+		summary:
+			"An offline-first spray diary built for smallholder farmers and agricultural co-ops working in low-connectivity dead zones. Farmers log chemical applications by voice, plain text or a photograph of the bottle — including foreign-language packaging — and the app splits tank mixes into structured records. Gemini Nano handles quick notes on-device with no signal, while Cloud Gemini via Firebase AI Logic parses harder tank mixes and bottle labels once connectivity returns. The model only parses the note; deterministic TypeScript computes every pre-harvest interval and worker re-entry date from verified pesticide label tables, flags repeated active ingredients, and publishes a crate QR code buyers can scan with no app or sign-in.",
+		method: [
+			{
+				label: "Hybrid AI",
+				value: "On-device Gemini Nano offline; Cloud Gemini via Firebase AI Logic on sync",
+			},
+			{
+				label: "Safety rules",
+				value: "Deterministic PHI and worker re-entry dates from verified label tables",
+			},
+			{
+				label: "Offline sync",
+				value: "PWA with IndexedDB write queue that reconciles on reconnect",
+			},
+			{
+				label: "Traceability",
+				value: "Public QR crate passport showing harvest clearance and spray history",
+			},
+			{
+				label: "Field context",
+				value: "Live Google Weather forecasts and colour-coded satellite plot maps",
+			},
+		],
+		stack: [
+			"TypeScript",
+			"React",
+			"Vite",
+			"PWA",
+			"Gemini Nano",
+			"Firebase AI Logic",
+			"Firestore",
+		],
+		links: [
+			{ label: "Live", href: "https://haven-spray-diary.web.app/" },
+			{ label: "Demo video", href: "https://youtu.be/H6RgN9teuVY" },
+			{
+				label: "Devpost",
+				href: "https://devpost.com/software/haven-offline-spray-diary-safe-harvest-dates",
+			},
+		],
+	},
+	{
+		id: "batchguard",
+		name: "BatchGuard",
+		kind: "AI food safety & SHE agent for dairy plants",
+		discipline: "ai",
+		year: "2026",
+		image: null,
+		video: {
+			youtubeId: "_up04iU7wos",
+			title: "BatchGuard: an AI food safety agent for dairy plants in Jira",
+		},
+		summary:
+			"An assignable Atlassian Rovo agent built in Jira for dairy plant food safety and Safety, Health & Environment compliance, shaped by real cold-store power outages and pasteuriser deviations on the plant floor. When assigned a deviation work item, BatchGuard traces every affected lot, runs a deterministic warming model to estimate pallet temperatures from storage position, and recommends dispositions — release, hold for QA, reprocess, destroy or recall for dispatched stock. It routes high-risk recovery jobs such as generator lockout/tagout only to certified on-shift technicians, flags recurring 90-day infrastructure faults, estimates stock loss and effluent load, and pauses behind a human-in-the-loop gate until the QA manager explicitly confirms before writing any Jira change.",
+		method: [
+			{
+				label: "Platform",
+				value: "Atlassian Rovo agent and Forge app backed by Cloud Run",
+			},
+			{
+				label: "Thermal model",
+				value: "Deterministic pallet warming estimates by cold-store position",
+			},
+			{
+				label: "Safeguard",
+				value: "Human-in-the-loop confirmation gate before any Jira state write",
+			},
+			{
+				label: "Dispatch",
+				value: "Routes lockout/tagout and restart tasks to certified on-shift staff",
+			},
+			{
+				label: "Impact",
+				value: "Estimates held stock value, recall exposure and effluent waste load",
+			},
+		],
+		stack: [
+			"TypeScript",
+			"Atlassian Forge",
+			"Atlassian Rovo",
+			"Express",
+			"Docker",
+			"Cloud Run",
+		],
+		links: [
+			{ label: "Demo video", href: "https://youtu.be/_up04iU7wos" },
+			{ label: "Devpost", href: "https://devpost.com/software/batchguard" },
 		],
 	},
 	{

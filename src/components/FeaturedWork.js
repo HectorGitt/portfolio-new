@@ -10,7 +10,10 @@ import { Page, Sheet, TagRow, Tag, revealUp, revealStagger } from "./ui";
 import { color, font, bp } from "../theme";
 
 /** The three that best show the operations-research half of the work. */
-const featured = selected.slice(0, 3);
+const featuredIds = ["solidify", "eaglesight", "locus"];
+const featured = featuredIds
+	.map((id) => selected.find((p) => p.id === id))
+	.filter(Boolean);
 
 const FeaturedWork = () => {
 	const [element, controls, start] = useScroll();
