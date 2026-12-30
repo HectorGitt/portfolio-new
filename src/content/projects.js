@@ -215,6 +215,59 @@ export const selected = [
 		],
 	},
 	{
+		id: "copernican",
+		name: "Copernican",
+		kind: "Solar system & Earth simulator",
+		discipline: "or",
+		year: "2025",
+		image: copernican,
+		summary:
+			"An interactive 3D simulation of the solar system that integrates orbital mechanics for planetary motion and sunlight dynamics, then overlays live natural-hazard events pulled from NASA's EONET API onto the Earth model. Scientific accuracy and browser performance held against each other.",
+		method: [
+			{ label: "Physics", value: "Keplerian orbital integration, sunlight dynamics" },
+			{ label: "Live data", value: "NASA EONET natural event feed" },
+			{ label: "Renderer", value: "Three.js over Vite" },
+		],
+		stack: ["Three.js", "JavaScript", "Vite", "NASA EONET"],
+		links: [
+			{ label: "Code", href: "https://github.com/HectorGitt/copernican" },
+			{ label: "Live", href: `https://copernican.${host}` },
+			{
+				label: "Write-up",
+				href: "https://medium.com/@deniyi_dev/building-the-copernican-solar-system-and-earth-simulator-with-live-nasa-eonet-data-e46798b97923",
+			},
+		],
+	},
+	{
+		id: "watchway",
+		name: "WatchWay",
+		kind: "Civic infrastructure registry & accountability tracker",
+		discipline: "or",
+		year: "2025",
+		image: watchway,
+		summary:
+			"A nationwide crowdsourced registry for the decay of Nigerian federal and state infrastructure, from washouts on the Lagos-Ibadan Expressway to missing manhole covers. Reports arrive as GIS telemetry and are ranked by hazard severity through a priority queue, so crews are dispatched against risk rather than against whoever complained loudest. The other half is public: a per-state tracker scoring safety, resolution rate and average response time, which turns the same data into pressure on the authorities responsible.",
+		method: [
+			{ label: "Input", value: "Crowdsourced reports as GIS telemetry" },
+			{ label: "Ranking", value: "Priority queue keyed on hazard severity" },
+			{ label: "Output", value: "Ordered municipal resource allocation" },
+			{
+				label: "Workflow",
+				value: "Reports move unverified, verified, fixed, resolved",
+			},
+			{
+				label: "Accountability",
+				value: "Per-state safety score, resolution rate and response time",
+			},
+		],
+		stack: ["TypeScript", "React", "Python", "GIS", "Priority queues"],
+		links: [
+			{ label: "Live", href: "https://watchway.stabilty.com/" },
+			{ label: "Code", href: "https://github.com/HectorGitt/watchway" },
+			{ label: "Backend", href: "https://github.com/HectorGitt/watchway-backend" },
+		],
+	},
+	{
 		id: "locus",
 		name: "Locus",
 		kind: "Distributed multi-agent routing system",
@@ -243,30 +296,6 @@ export const selected = [
 			{
 				label: "Write-up",
 				href: "https://medium.com/@deniyi_dev/building-locus-a-multi-agent-ai-travel-assistant-from-scratch-53fb89125ba7",
-			},
-		],
-	},
-	{
-		id: "copernican",
-		name: "Copernican",
-		kind: "Solar system & Earth simulator",
-		discipline: "or",
-		year: "2025",
-		image: copernican,
-		summary:
-			"An interactive 3D simulation of the solar system that integrates orbital mechanics for planetary motion and sunlight dynamics, then overlays live natural-hazard events pulled from NASA's EONET API onto the Earth model. Scientific accuracy and browser performance held against each other.",
-		method: [
-			{ label: "Physics", value: "Keplerian orbital integration, sunlight dynamics" },
-			{ label: "Live data", value: "NASA EONET natural event feed" },
-			{ label: "Renderer", value: "Three.js over Vite" },
-		],
-		stack: ["Three.js", "JavaScript", "Vite", "NASA EONET"],
-		links: [
-			{ label: "Code", href: "https://github.com/HectorGitt/copernican" },
-			{ label: "Live", href: `https://copernican.${host}` },
-			{
-				label: "Write-up",
-				href: "https://medium.com/@deniyi_dev/building-the-copernican-solar-system-and-earth-simulator-with-live-nasa-eonet-data-e46798b97923",
 			},
 		],
 	},
@@ -317,35 +346,6 @@ export const selected = [
 		links: [
 			{ label: "Code", href: "https://github.com/HectorGitt/enzo" },
 			{ label: "Live", href: "https://enzo.stabilty.com/" },
-		],
-	},
-	{
-		id: "watchway",
-		name: "WatchWay",
-		kind: "Civic infrastructure registry & accountability tracker",
-		discipline: "or",
-		year: "2025",
-		image: watchway,
-		summary:
-			"A nationwide crowdsourced registry for the decay of Nigerian federal and state infrastructure, from washouts on the Lagos-Ibadan Expressway to missing manhole covers. Reports arrive as GIS telemetry and are ranked by hazard severity through a priority queue, so crews are dispatched against risk rather than against whoever complained loudest. The other half is public: a per-state tracker scoring safety, resolution rate and average response time, which turns the same data into pressure on the authorities responsible.",
-		method: [
-			{ label: "Input", value: "Crowdsourced reports as GIS telemetry" },
-			{ label: "Ranking", value: "Priority queue keyed on hazard severity" },
-			{ label: "Output", value: "Ordered municipal resource allocation" },
-			{
-				label: "Workflow",
-				value: "Reports move unverified, verified, fixed, resolved",
-			},
-			{
-				label: "Accountability",
-				value: "Per-state safety score, resolution rate and response time",
-			},
-		],
-		stack: ["TypeScript", "React", "Python", "GIS", "Priority queues"],
-		links: [
-			{ label: "Live", href: "https://watchway.stabilty.com/" },
-			{ label: "Code", href: "https://github.com/HectorGitt/watchway" },
-			{ label: "Backend", href: "https://github.com/HectorGitt/watchway-backend" },
 		],
 	},
 	{
